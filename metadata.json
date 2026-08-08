@@ -1,0 +1,6 @@
+{
+  "name": "Fanta İçen Hesap Makinesi",
+  "description": "Her hesaplamadan sonra Fanta içen eğlenceli ve modern hesap makinesi!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
